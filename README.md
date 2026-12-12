@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blackboard Café
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?logo=prisma)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
-First, run the development server:
+## Overview
+
+A full-stack restaurant website and management platform
+designed to support digital hospitality experiences,
+customer reservations and administrative operations.
+
+## Key Features
+
+- Restaurant website
+- Customer reservation management
+- Contact inquiry management
+- Newsletter subscriptions
+- Restaurant settings
+- Administrative dashboard
+- Admin authentication
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | Full-stack framework |
+| React 19 | User interface |
+| TypeScript | Type-safe development |
+| Tailwind CSS 4 | Styling |
+| Prisma | Database access |
+| PostgreSQL / Supabase | Database |
+| NextAuth | Authentication |
+| Zod | Input validation |
+
+## Local Development
+
+```bash
+git clone https://github.com/123-xy/blackboard-website.git
+cd blackboard-website
+npm install
+```
+
+Create a local .env.local file using the supplied
+.env.local.example as a reference.
+
+Configure your own development database and authentication
+settings. Never commit credentials or production secrets.
+
+Follow NEW-SUPABASE-SETUP.md for database setup.
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Purpose |
+|---|---|
+| npm run dev | Development server |
+| npm run build | Production build |
+| npm run start | Production server |
+| npm run lint | Code quality checks |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+- src/ — Application source
+- public/ — Static assets
+- prisma/ — Database schema and setup
+- scripts/ — Administrative setup utilities
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Database Documentation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See [Supabase Setup](NEW-SUPABASE-SETUP.md).
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project includes documentation for Vercel deployment
+and PostgreSQL database configuration.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+[Developer GitHub](https://github.com/123-xy)
