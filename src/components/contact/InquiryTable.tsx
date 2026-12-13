@@ -54,6 +54,9 @@ export default function InquiryTable({
   onView: (inquiry: InquiryRow) => void;
   canDelete?: boolean;
 }) {
+  "use no memo";
+
+  // TanStack Table exposes mutable functions that React Compiler cannot memoize safely.
   const [busyId, setBusyId] = useState<string | null>(null);
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [bulkBusy, setBulkBusy] = useState(false);
@@ -227,6 +230,7 @@ export default function InquiryTable({
     [busyId, selected, rows, canDelete, toggleSelected, toggleSelectAll, handleStatusChange, handleDelete, onView]
   );
 
+  // eslint-disable-next-line react-hooks/incompatible-library -- This component explicitly opts out with "use no memo".
   const table = useReactTable({
     data: rows,
     columns,

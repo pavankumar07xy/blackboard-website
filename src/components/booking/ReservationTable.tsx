@@ -53,6 +53,9 @@ export default function ReservationTable({
   onRefresh: () => void;
   canDelete?: boolean;
 }) {
+  "use no memo";
+
+  // TanStack Table exposes mutable functions that React Compiler cannot memoize safely.
   const [busyId, setBusyId] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<{ id: string; message: string; error?: boolean } | null>(null);
   const [selected, setSelected] = useState<Set<string>>(new Set());
@@ -258,6 +261,7 @@ export default function ReservationTable({
     [busyId, feedback, selected, rows, canDelete, toggleSelected, toggleSelectAll, handleStatusChange, handleResend, handleDelete]
   );
 
+  // eslint-disable-next-line react-hooks/incompatible-library -- This component explicitly opts out with "use no memo".
   const table = useReactTable({
     data: rows,
     columns,
